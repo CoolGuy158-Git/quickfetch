@@ -5,7 +5,7 @@ Supports **custom ASCII art** for maximum flex.
 
 ---
 
-## 📦 Installation
+## Installation
 
 ### **Windows**
 1. Download `quickfetch.exe`.
