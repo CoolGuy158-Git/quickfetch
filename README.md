@@ -95,10 +95,11 @@ Same directory where you placed the binary.
 
 Example ASCII:
 
-  /\_/\  
- ( o.o ) 
-  > ^ <
-
+```text
+   /\_/\  
+  ( o.o ) 
+   > ^ <  
+```
 
 Restart terminal → run:
 
